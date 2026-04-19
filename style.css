@@ -1,0 +1,80 @@
+/* Custom Anti-Gravity Styles */
+
+/* Float animation for elements */
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-15px); }
+    100% { transform: translateY(0px); }
+}
+
+.anti-gravity-element {
+    animation: float 4s ease-in-out infinite;
+}
+
+/* Background animated blobs */
+@keyframes blob {
+    0% { transform: translate(0px, 0px) scale(1); }
+    33% { transform: translate(30px, -50px) scale(1.1); }
+    66% { transform: translate(-20px, 20px) scale(0.9); }
+    100% { transform: translate(0px, 0px) scale(1); }
+}
+
+.animate-blob {
+    animation: blob 15s infinite;
+}
+
+.animation-delay-2000 {
+    animation-delay: 2s;
+}
+
+.animation-delay-4000 {
+    animation-delay: 4s;
+}
+
+/* Glassmorphism Utilities */
+.glass-nav {
+    background: rgba(11, 12, 16, 0.6);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+}
+
+.glass-card {
+    background: rgba(31, 40, 51, 0.4);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+}
+
+.glow-line {
+    box-shadow: 0 0 15px rgba(102, 252, 241, 0.8);
+}
+
+/* Custom Scrollbar for Chat */
+#chat-messages::-webkit-scrollbar {
+    width: 6px;
+}
+#chat-messages::-webkit-scrollbar-track {
+    background: rgba(11, 12, 16, 0.5);
+    border-radius: 4px;
+}
+#chat-messages::-webkit-scrollbar-thumb {
+    background: rgba(102, 252, 241, 0.3);
+    border-radius: 4px;
+}
+#chat-messages::-webkit-scrollbar-thumb:hover {
+    background: rgba(102, 252, 241, 0.6);
+}
+
+/* Hide scrollbar on whole page for cleaner look (optional, but requested for futuristic apps) */
+body::-webkit-scrollbar {
+    width: 8px;
+}
+body::-webkit-scrollbar-track {
+    background: #0B0C10; 
+}
+body::-webkit-scrollbar-thumb {
+    background: #1F2833; 
+    border-radius: 10px;
+}
+body::-webkit-scrollbar-thumb:hover {
+    background: #45A29E; 
+}

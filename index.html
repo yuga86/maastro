@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MAASTRO Educational Institutions | Anti-Gravity Experience</title>
+    <meta name="description" content="Welcome to MAASTRO Educational Institutions in Kathlapur & Korutla. Experience our futuristic, anti-gravity approach to learning.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS (CDN for simple static site) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Outfit', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            dark: '#0B0C10',
+                            primary: '#45A29E',
+                            accent: '#66FCF1',
+                            light: '#C5C6C7',
+                            darker: '#1F2833'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Swiper.js CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    
+    <!-- AOS CSS for scroll animations -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body class="bg-brand-dark text-white font-sans overflow-x-hidden relative">
+
+    <!-- Parallax Background Elements -->
+    <div class="fixed inset-0 z-0 pointer-events-none overflow-hidden">
+        <div class="absolute top-[-10%] left-[-10%] w-[50vw] h-[50vw] bg-brand-primary opacity-20 rounded-full mix-blend-screen filter blur-[100px] animate-blob"></div>
+        <div class="absolute top-[20%] right-[-10%] w-[40vw] h-[40vw] bg-brand-accent opacity-20 rounded-full mix-blend-screen filter blur-[100px] animate-blob animation-delay-2000"></div>
+        <div class="absolute bottom-[-20%] left-[20%] w-[60vw] h-[60vw] bg-purple-600 opacity-20 rounded-full mix-blend-screen filter blur-[100px] animate-blob animation-delay-4000"></div>
+    </div>
+
+    <!-- Glassmorphism Navbar -->
+    <nav class="fixed w-full z-50 glass-nav transition-all duration-300 py-4 px-6 md:px-12">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <a href="#" class="text-2xl font-heading font-bold text-transparent bg-clip-text bg-gradient-to-r from-brand-accent to-brand-primary">
+                MAASTRO
+            </a>
+            <div class="hidden md:flex space-x-8 items-center font-medium">
+                <a href="#about" class="hover:text-brand-accent transition-colors">About</a>
+                <a href="#institutions" class="hover:text-brand-accent transition-colors">Institutions</a>
+                <a href="#contact" class="hover:text-brand-accent transition-colors">Locations</a>
+                <a href="#" class="bg-brand-primary/20 border border-brand-accent text-brand-accent px-6 py-2 rounded-full hover:bg-brand-accent hover:text-brand-dark transition-all duration-300 anti-gravity-element hover:translate-y-[-5px]">Apply Now</a>
+            </div>
+            <!-- Mobile Menu Button -->
+            <button class="md:hidden text-white focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+    </nav>
+
+    <!-- App Container -->
+    <div class="relative z-10">
+        
+        <!-- Hero Section with Swiper -->
+        <header class="h-screen w-full relative">
+            <div class="swiper mySwiper w-full h-full">
+                <div class="swiper-wrapper">
+                    <!-- Slide 1 -->
+                    <div class="swiper-slide relative">
+                        <img src="./assets/images/real_maastro.jpg" alt="MAASTRO Campus Aerial View" class="w-full h-full object-cover object-center filter saturate-150 contrast-125 brightness-110 scale-105 transform transition-transform duration-10000 hover:scale-110" />
+                        <div class="absolute inset-0 bg-brand-dark/40 flex items-center justify-center text-center px-4">
+                            <div class="max-w-4xl" data-aos="fade-up" data-aos-duration="1500">
+                                <h1 class="text-5xl md:text-7xl font-heading font-extrabold mb-6 anti-gravity-element pb-4 text-transparent bg-clip-text bg-gradient-to-b from-white to-brand-accent drop-shadow-[0_0_25px_rgba(102,252,241,0.5)]">
+                                    Defy <span class="text-brand-primary">Gravity.</span><br> Elevate Your Mind.
+                                </h1>
+                                <p class="text-xl md:text-2xl text-white font-medium drop-shadow-md mb-10 w-3/4 mx-auto leading-relaxed">
+                                    Experience the future of education at MAASTRO Institutions in Kathlapur & Korutla.
+                                </p>
+                                <a href="#institutions" class="inline-block bg-gradient-to-r from-brand-primary to-blue-500 text-white font-bold py-4 px-10 rounded-full shadow-[0_0_20px_rgba(102,252,241,0.5)] hover:shadow-[0_0_40px_rgba(102,252,241,0.8)] transform hover:-translate-y-2 transition-all duration-300 backdrop-blur-md">
+                                    Explore Our World
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Slide 2 -->
+                    <div class="swiper-slide relative">
+                        <img src="./assets/images/real_maastro2.jpg" alt="MAASTRO Campus Life" class="w-full h-full object-cover object-center filter saturate-150 contrast-125 brightness-110 scale-105 transform transition-transform duration-10000 hover:scale-110" />
+                        <div class="absolute inset-0 bg-brand-dark/40 flex items-center justify-center text-center px-4">
+                            <div class="max-w-4xl" data-aos="fade-up" data-aos-duration="1500">
+                                <h1 class="text-5xl md:text-7xl font-heading font-extrabold mb-6 anti-gravity-element pb-4 text-transparent bg-clip-text bg-gradient-to-b from-white to-brand-accent drop-shadow-[0_0_25px_rgba(102,252,241,0.5)]">
+                                    Shaping <span class="text-brand-primary">Tomorrow.</span>
+                                </h1>
+                                <p class="text-xl md:text-2xl text-white font-medium drop-shadow-md mb-10 w-3/4 mx-auto leading-relaxed">
+                                    Join a vibrant community dedicated to holistic excellence and innovation.
+                                </p>
+                                <a href="#institutions" class="inline-block bg-gradient-to-r from-brand-primary to-blue-500 text-white font-bold py-4 px-10 rounded-full shadow-[0_0_20px_rgba(102,252,241,0.5)] hover:shadow-[0_0_40px_rgba(102,252,241,0.8)] transform hover:-translate-y-2 transition-all duration-300 backdrop-blur-md">
+                                    Discover More
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Scroll Indicator -->
+            <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 z-20 flex flex-col items-center animate-bounce opacity-70">
+                <span class="text-sm tracking-widest mb-2 font-heading">SCROLL</span>
+                <svg class="w-6 h-6 text-brand-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path></svg>
+            </div>
+        </header>
+
+        <!-- Institutions Section -->
+        <section id="institutions" class="py-32 px-6 md:px-12 relative">
+            <div class="max-w-7xl mx-auto">
+                <div class="text-center mb-20" data-aos="fade-down">
+                    <h2 class="text-4xl md:text-5xl font-heading font-bold mb-4 text-transparent bg-clip-text bg-gradient-to-r from-white to-brand-accent">Our Academic Orbit</h2>
+                    <div class="w-24 h-1 bg-brand-accent mx-auto rounded-full glow-line"></div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                    
+                    <!-- Play School Card -->
+                    <div class="tilt-card glass-card rounded-3xl overflow-hidden shadow-[0_20px_50px_rgba(0,0,0,0.5)] border border-white/10 p-6 flex flex-col" data-aos="zoom-in" data-aos-delay="100">
+                        <div class="h-48 w-full rounded-2xl overflow-hidden mb-6 relative">
+                            <img src="./assets/images/playschool.png" alt="Play School" class="w-full h-full object-cover">
+                            <div class="absolute inset-0 bg-gradient-to-t from-brand-dark to-transparent"></div>
+                        </div>
+                        <h3 class="text-2xl font-heading font-bold mb-3 text-brand-accent">Play School</h3>
+                        <p class="text-brand-light mb-6 flex-grow">Interactive, colorful, and engaging environments designed for the youngest minds to float into learning.</p>
+                        <a href="#" class="text-white hover:text-brand-accent flex items-center font-medium transition-colors group">
+                            Discover More 
+                            <svg class="w-5 h-5 ml-2 transform group-hover:translate-x-2 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                        </a>
+                    </div>
+                    
+                    <!-- School Card -->
+                    <div class="tilt-card glass-card rounded-3xl overflow-hidden shadow-[0_20px_50px_rgba(0,0,0,0.5)] border border-white/10 p-6 flex flex-col transform md:-translate-y-10" data-aos="zoom-in" data-aos-delay="200">
+                        <div class="h-48 w-full rounded-2xl overflow-hidden mb-6 relative">
+                            <!-- Placeholder, reuse campus for now or generic -->
+                            <img src="./assets/images/campus.png" alt="School" class="w-full h-full object-cover">
+                            <div class="absolute inset-0 bg-gradient-to-t from-brand-dark to-transparent"></div>
+                        </div>
+                        <h3 class="text-2xl font-heading font-bold mb-3 text-brand-accent">MAASTRO School</h3>
+                        <p class="text-brand-light mb-6 flex-grow">A comprehensive curriculum wrapped in futuristic pedagogy. Preparing students for tomorrow, today.</p>
+                        <a href="#" class="text-white hover:text-brand-accent flex items-center font-medium transition-colors group">
+                            Discover More 
+                            <svg class="w-5 h-5 ml-2 transform group-hover:translate-x-2 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                        </a>
+                    </div>
+
+                    <!-- Junior College Card -->
+                    <div class="tilt-card glass-card rounded-3xl overflow-hidden shadow-[0_20px_50px_rgba(0,0,0,0.5)] border border-white/10 p-6 flex flex-col" data-aos="zoom-in" data-aos-delay="300">
+                        <div class="h-48 w-full rounded-2xl overflow-hidden mb-6 relative">
+                            <img src="./assets/images/college.png" alt="Junior College" class="w-full h-full object-cover">
+                            <div class="absolute inset-0 bg-gradient-to-t from-brand-dark to-transparent"></div>
+                        </div>
+                        <h3 class="text-2xl font-heading font-bold mb-3 text-brand-accent">Junior College</h3>
+                        <p class="text-brand-light mb-4">Launch your career with our specialized streams equipped with state-of-the-art labs.</p>
+                        <div class="flex flex-wrap gap-2 mb-6 flex-grow">
+                            <span class="px-3 py-1 bg-brand-darker border border-brand-primary/30 rounded-full text-sm font-medium text-brand-primary shadow-[0_0_10px_rgba(69,162,158,0.2)]">MPC</span>
+                            <span class="px-3 py-1 bg-brand-darker border border-brand-primary/30 rounded-full text-sm font-medium text-brand-primary shadow-[0_0_10px_rgba(69,162,158,0.2)]">BiPC</span>
+                            <span class="px-3 py-1 bg-brand-darker border border-brand-primary/30 rounded-full text-sm font-medium text-brand-primary shadow-[0_0_10px_rgba(69,162,158,0.2)]">CEC</span>
+                        </div>
+                        <a href="#" class="text-white hover:text-brand-accent flex items-center font-medium transition-colors group">
+                            Discover More 
+                            <svg class="w-5 h-5 ml-2 transform group-hover:translate-x-2 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Location & Contact Footer -->
+        <footer id="contact" class="glass-nav border-t border-white/10 pt-20 pb-10 px-6 md:px-12 relative overflow-hidden">
+            <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
+                <div>
+                    <h2 class="text-3xl font-heading font-bold text-brand-accent mb-6">MAASTRO</h2>
+                    <p class="text-brand-light mb-6">Defying the gravity of traditional education. Join us across our state-of-the-art campuses.</p>
+                </div>
+                <div>
+                    <h3 class="text-xl font-heading font-semibold mb-4 text-white">Locations</h3>
+                    <ul class="space-y-3 text-brand-light">
+                        <li class="flex items-start">
+                            <svg class="w-6 h-6 mr-2 text-brand-primary flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                            <span>Kathlapur Campus<br>Modern District, TS</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-6 h-6 mr-2 text-brand-primary flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                            <span>Korutla Campus<br>Tech Hub Area, TS</span>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-heading font-semibold mb-4 text-white">Contact</h3>
+                    <ul class="space-y-3 text-brand-light">
+                        <li>Email: info@maastro.edu</li>
+                        <li>Phone: <span class="text-brand-accent font-semibold text-lg">+91 [PLEASE INSERT NUMBER HERE]</span></li>                    </ul>
+                </div>
+            </div>
+            <div class="text-center text-sm text-brand-light/60 border-t border-white/5 pt-8">
+                &copy; 2026 MAASTRO Educational Institutions. All rights reserved.
+            </div>
+        </footer>
+
+    </div>
+
+    <!-- Integrated Chatbot -->
+    <div id="chatbot-container" class="fixed bottom-6 right-6 z-[100] flex flex-col items-end">
+        <!-- Chat Area (Hidden by default) -->
+        <div id="chat-window" class="hidden mb-4 w-80 glass-card rounded-2xl shadow-[0_10px_40px_rgba(0,0,0,0.6)] border border-brand-accent/20 overflow-hidden transform scale-95 opacity-0 transition-all duration-300 origin-bottom-right">
+            <!-- Header -->
+            <div class="bg-gradient-to-r from-brand-darker to-brand-dark p-4 border-b border-white/10 flex justify-between items-center">
+                <div class="flex items-center space-x-2">
+                    <div class="w-2 h-2 rounded-full bg-brand-accent shadow-[0_0_5px_#66FCF1] animate-pulse"></div>
+                    <h3 class="font-heading font-semibold text-white">MAASTRO Bot</h3>
+                </div>
+                <button id="close-chat" class="text-brand-light hover:text-white transition-colors">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+                </button>
+            </div>
+            <!-- Body -->
+            <div id="chat-messages" class="h-64 p-4 overflow-y-auto bg-brand-dark/40 flex flex-col space-y-4 text-sm">
+                <div class="flex">
+                    <div class="bg-brand-darker border border-brand-primary/30 text-white p-3 rounded-2xl rounded-tl-none max-w-[85%] shadow-md">
+                        Hello! Welcome to MAASTRO. How can I help you today? Try asking about "admission" or "location".
+                    </div>
+                </div>
+            </div>
+            <!-- Input -->
+            <div class="p-3 bg-brand-dark/80 border-t border-white/10 flex items-center">
+                <input type="text" id="chat-input" placeholder="Type a message..." class="flex-grow bg-transparent text-white border-none focus:ring-0 text-sm px-2 outline-none">
+                <button id="send-chat" class="text-brand-accent hover:text-white transition-colors p-2">
+                    <svg class="w-5 h-5 transform rotate-90" fill="currentColor" viewBox="0 0 20 20"><path d="M10.894 2.553a1 1 0 00-1.788 0l-7 14a1 1 0 001.169 1.409l5-1.429A1 1 0 009 15.571V11a1 1 0 112 0v4.571a1 1 0 00.725.962l5 1.428a1 1 0 001.17-1.408l-7-14z"></path></svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Float Bubble button -->
+        <button id="chat-toggle" class="w-16 h-16 rounded-full bg-gradient-to-tr from-brand-primary to-brand-accent shadow-[0_0_20px_rgba(102,252,241,0.5)] hover:shadow-[0_0_30px_rgba(102,252,241,0.8)] flex items-center justify-center text-brand-dark hover:scale-110 transition-all duration-300 anti-gravity-element focus:outline-none">
+            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"></path></svg>
+        </button>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js"></script>
+    <script src="./app.js"></script>
+</body>
+</html>
